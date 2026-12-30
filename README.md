@@ -8,4 +8,4 @@ smart playlist that updates as your collection grows.
 
 Timbre is a new app from RefugeWorks, in active pre-release development.
 
-[Privacy policy for Android](PRIVACY.md) ? [Contact](mailto:timbre@refugeworks.com)
+[Privacy policy for Android](PRIVACY.md) · [Contact](mailto:timbre@refugeworks.com)
